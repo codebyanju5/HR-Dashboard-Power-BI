@@ -27,13 +27,11 @@ This project demonstrates an interactive HR Analytics Dashboard built in Power B
 All DAX measures used in this project are documented here: [HR_Dashboard.md](HR_Dashboard.md)
 
 ## Notes
-- All measures reference `'HR Analytics Data'`. Change the table name if your dataset is different.  
 - Percentages use `DIVIDE()` to safely handle division by zero.  
 - These measures can be used in cards, tables, and charts in Power BI for a complete HR analytics dashboard.
 
 ### 🏷️ Created By
 **Email: anjali.bideveloper@gmail.com**
-📅 *October 2025*  
 📧 *Data Analytics Enthusiast | Power BI Learner*
 
 
